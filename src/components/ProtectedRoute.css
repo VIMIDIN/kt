@@ -1,0 +1,30 @@
+/* Стили для защищенных маршрутов */
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 200px);
+  font-size: 20px;
+  color: #666;
+}
+
+.access-denied {
+  text-align: center;
+  padding: 100px 20px;
+  background: #fff;
+  border-radius: 12px;
+  margin: 40px 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.access-denied h2 {
+  font-size: 32px;
+  color: #f44336;
+  margin-bottom: 20px;
+}
+
+.access-denied p {
+  font-size: 18px;
+  color: #666;
+}
+

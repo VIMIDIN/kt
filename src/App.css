@@ -1,0 +1,38 @@
+/* Стили главного компонента приложения */
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Основной контент */
+.main-content {
+  flex: 1;
+  padding-top: 80px; /* Отступ для фиксированной навигации */
+}
+
+/* Футер */
+.footer {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: #fff;
+  padding: 30px 20px;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.footer-content p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .main-content {
+    padding-top: 70px;
+  }
+  
+  .footer {
+    padding: 20px 15px;
+  }
+}
+
